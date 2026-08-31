@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou HLG!
+# 👋 Olá, eu sou Pedro, mas conhecido como HLG!
 
 💻 Estudante de Desenvolvimento de Sistemas  
 🎮 Gosto de criar jogos e inventar projetos aleatórios  
