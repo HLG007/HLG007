@@ -1,16 +1,74 @@
-## Hi there 👋
+# 👋 Olá, eu sou HLG!
 
-<!--
-**HLG007/HLG007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Estudante de Desenvolvimento de Sistemas  
+🎮 Gosto de criar jogos e inventar projetos aleatórios  
+🐍 Python é provavelmente a linguagem que mais uso  
+🚀 Sempre testando alguma tecnologia nova
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Sobre mim
+
+
+Já brinquei/programmei com várias linguagens e tecnologias:
+
+- 🐍 Python
+- ☕ Kotlin
+- 🎮 GML
+- 🤖 GDScript
+- ⚙️ C#
+- 🌐 TypeScript
+- 🌙 Lua
+
+Gosto principalmente de **programação, desenvolvimento de jogos e criar coisas do zero**.
+
+---
+
+## 🛠️ Tecnologias que já usei
+
+<div style="display: inline_block"><br>
+
+<img align="center" alt="Python" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
+
+<img align="center" alt="Kotlin" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg">
+
+<img align="center" alt="C#" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg">
+
+<img align="center" alt="GDScript" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg">
+
+<img align="center" alt="TypeScript" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
+
+<img align="center" alt="Lua" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg">
+
+</div>
+
+---
+
+## 🎮 O que eu gosto de fazer
+
+🎮 Desenvolvimento de jogos  
+💻 Programação  
+🧪 Fazer projetos e experimentar ideias  
+🤖 Aprender tecnologias novas  
+
+---
+
+## 📊 GitHub
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight)
+
+---
+
+## 🌐 Onde me encontrar
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/pedrohenrique_pogr/)
+
+---
+
+### 💭
+
+> "Se funciona, não mexe.  
+> ...  
+> Tá, vou mexer."
+
+⭐ Se algum projeto meu for útil ou interessante, deixa uma estrela :)
